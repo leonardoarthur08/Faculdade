@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Minha primeira página</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+    <h1>Olá, eu sou o Leonardo</h1>
+
+    <h2>Sobre mim</h2>
+    <p>Estudo Engenharia de Software e estou aprendendo HTML.</p>
+
+    <h2>O que eu gosto</h2>
+    <p>Futebol,Treinar,e jogos</p>
+
+    <h2>Onde eu estudo</h2>
+    <p><a href="https://newtonpaiva.br">
+            Centro Universitário Newton Paiva</a></p>
+
+    <img src="img/foto.jpg" alt="Foto do campus" width="400">
+    <nav>
+        <ul>
+            <li><a href=#sobre>Sobre mim</a></li>
+            <li><a href=#gostos>O que eu gosto</a></li>
+            <li><a href=#contato>Contato</a></li>
+        </ul>
+    </nav>
+    <section id="gostos">
+        <h2>Oque eu gosto</h2>
+
+        <h3>Minhas três musicas favoritas</h3>
+        <ol>
+            <li>Backstage</li>
+            <li>Isso é sério</li>
+            <li>333</li>
+        </ol>
+    </section>
+    <section id=dados>
+        <h2>Meus horários </h2>
+        <table>
+            <caption>Aulas do semestre</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Dias</th>
+                    <th scope="col">Disciplina</th>
+                    <th scope="col">Sala</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- uma <tr> por dia -->
+            </tbody>
+        </table>
+    </section>
+    <section id="Contato">
+        <h2>Fale comigo</h2>
+        <form action="#" method="post">
+
+        </form>
+        <fieldset>
+            <legend>Meus dados</legend>
+            <div>
+                <label for="Nome">Leo</label>
+                <input type="text" id="Leo" name="Leo" required>
+            </div>
+            <div>
+                <label> for="assunto">assunto</label>
+                <select id="assunto" name="assunto"> ... </select>
+            </div>
+        </fieldset>
+        <p class="destaque">Este muda.</p>
+        <p>Este não.</p>
+        <li class="destaque">Este também muda.</li>
+        <p class="destaque aviso">Duas classes,
+            separadas por espaço.</p>
+
+
+        </form>
+    </section>
+
+
+
+
+</body>
+
+
+
+
+
+</html>
